@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="favicon.png">
+<title>Shade | متصفح أندرويد شخصي</title>
+<meta name="description" content="Shade متصفح أندرويد خفيف بملفات تعريف منفصلة.">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;background:#0b0d12;color:#e8eaf0;line-height:1.7;overflow-x:hidden}
+.bg{position:fixed;inset:0;z-index:-1;overflow:hidden}
+.orb{position:absolute;border-radius:50%;filter:blur(70px);opacity:.35;animation:float 14s ease-in-out infinite}
+.o1{width:380px;height:380px;background:#5a74ff;top:-80px;right:-60px}
+.o2{width:320px;height:320px;background:#6b2fd1;bottom:-60px;left:-80px;animation-delay:-5s}
+.o3{width:220px;height:220px;background:#2fa3d1;top:45%;left:40%;animation-delay:-9s;opacity:.2}
+@keyframes float{0%,100%{transform:translate(0,0)}50%{transform:translate(30px,-40px)}}
+.wrap{max-width:760px;margin:0 auto;padding:24px}
+header{padding:48px 0 16px;text-align:center}
+.logo{width:96px;height:96px;border-radius:22px;animation:pop 1s ease both,bob 6s ease-in-out 1s infinite}
+@keyframes pop{from{transform:scale(.5);opacity:0}to{transform:scale(1);opacity:1}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+h1{font-size:56px;margin:12px 0 0;letter-spacing:2px;background:linear-gradient(90deg,#e8eaf0,#8fa5ff,#e8eaf0);background-size:200%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
+@keyframes shine{to{background-position:200% 0}}
+.tag{color:#9aa3b5;font-size:19px;margin:6px 0 26px}
+.btn{display:inline-block;background:#6c8cff;color:#0b0d12;font-weight:700;padding:14px 32px;border-radius:14px;text-decoration:none;font-size:18px;border:0;cursor:pointer;box-shadow:0 0 0 0 rgba(108,140,255,.6);animation:pulse 2.4s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 18px rgba(108,140,255,0)}100%{box-shadow:0 0 0 0 rgba(108,140,255,0)}}
+.small{color:#8a93a6;font-size:14px;margin-top:12px}
+.btn-dl{display:block;width:100%;background:#6c3bd2;color:#fff;font-weight:700;padding:17px 24px;border-radius:14px;text-decoration:none;font-size:19px;letter-spacing:.2px;box-shadow:0 8px 22px rgba(108,59,210,.35)}
+h2{font-size:24px;margin:44px 0 16px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:560px){.grid{grid-template-columns:1fr}h1{font-size:44px}}
+.card{background:rgba(23,26,33,.8);border:1px solid #262b36;border-radius:16px;padding:18px;opacity:0;transform:translateY(24px);animation:in .7s ease forwards}
+.card:nth-child(2){animation-delay:.15s}.card:nth-child(3){animation-delay:.3s}.card:nth-child(4){animation-delay:.45s}
+@keyframes in{to{opacity:1;transform:none}}
+.card h3{margin:0 0 6px;font-size:18px;color:#a9b9ff}
+.card p{margin:0;color:#b6bdcc;font-size:15px}
+.shots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;justify-items:center;padding:6px 0 10px}
+.phone{width:100%;max-width:200px;margin:0;background:#0e1016;border:1px solid #2c3242;border-radius:26px;padding:8px;box-shadow:0 12px 28px rgba(0,0,0,.45);opacity:0;transform:translateY(24px);animation:in .7s ease forwards}
+.phone:nth-child(2){animation-delay:.12s}.phone:nth-child(3){animation-delay:.24s}.phone:nth-child(4){animation-delay:.36s}
+.phone img{display:block;width:100%;height:auto;border-radius:19px}
+.phone figcaption{font-size:12.5px;color:#8a93a6;text-align:center;padding:8px 2px 2px;line-height:1.45}
+@media(max-width:760px){.shots{grid-template-columns:1fr 1fr;gap:12px}}
+.note{background:#171a21;border:1px solid #262b36;border-radius:12px;padding:16px;color:#b6bdcc}
+ol{padding-inline-start:22px}li{margin:6px 0}
+input{width:100%;padding:10px;border-radius:8px;border:1px solid #262b36;background:#171a21;color:#e8eaf0}
+.user{display:inline-block;font-size:30px;font-weight:700;color:#0b0d12;background:#6c8cff;padding:10px 26px;border-radius:14px;user-select:all;margin:0 0 16px}
+.price{font-size:34px;font-weight:700;color:#8fa5ff}
+footer{text-align:center;color:#6f7889;font-size:13px;padding:36px 0}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important;transform:none!important}}
+.vid{position:relative;width:100%;max-width:560px;aspect-ratio:16/9;margin:22px auto 0;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.12);background:#000;box-shadow:0 10px 30px rgba(0,0,0,.4)}.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+</style>
+</head>
+<body>
+<div class="bg"><div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div></div>
+<div class="wrap">
+<header>
+<img class="logo" src="icon.png" alt="Shade">
+<h1>Shade</h1>
+<p class="tag">متصفح أندرويد شخصي، خفيف وبسيط</p>
+<a class="btn" href="https://wa.me/Ra.Alpha">لشراء النسخة الكاملة: كلمني على واتساب</a>
+<p class="small">أندرويد 8 أو أحدث.</p>
+<p style="margin:14px 0 0"><a class="btn-dl" href="Shade-0.12.apk" download>تحميل النسخة الأساسية 0.12 (APK)</a></p>
+<div class="vid"><iframe src="https://www.youtube.com/embed/MxhY4VxGnL4?rel=0" title="فيديو شرح Shade" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+</header>
+
+<h2>المميزات</h2>
+<div class="grid">
+<div class="card"><h3>ملفات تعريف</h3><p>ملفات تعريف (Profiles) بتخزين منفصل لكل ملف.</p></div>
+<div class="card"><h3>يتماشى مع الـ VPN</h3><p>مصمم يضبط الموقع والمنطقة الزمنية واللغة حسب شبكة الـ VPN اللي بتستخدمها.</p></div>
+<div class="card"><h3>صفحة رئيسية بتاعتك</h3><p>تقدر تعدّل المواقع والاقتراحات في الصفحة الرئيسية.</p></div>
+<div class="card"><h3>خفيف</h3><p>ملف صغير جدا (أقل من 2 ميجا) بيشتغل على أغلب موبايلات أندرويد.</p></div>
+</div>
+
+<h2>صور من التطبيق</h2>
+<div class="shots">
+<figure class="phone"><img src="shots/profile.jpg" width="720" height="1604" loading="lazy" alt="شاشة ملفات التعريف في تطبيق Shade"><figcaption>ملفات تعريف منفصلة</figcaption></figure>
+<figure class="phone"><img src="shots/vpn.jpg" width="718" height="1599" loading="lazy" alt="إعدادات المنطقة الزمنية والموقع في تطبيق Shade"><figcaption>ضبط المنطقة الزمنية والموقع</figcaption></figure>
+<figure class="phone"><img src="shots/home.jpg" width="720" height="1604" loading="lazy" alt="الصفحة الرئيسية في تطبيق Shade"><figcaption>صفحة رئيسية بالمواقع اللي تختارها</figcaption></figure>
+<figure class="phone"><img src="shots/menu.jpg" width="720" height="1604" loading="lazy" alt="قائمة تطبيق Shade"><figcaption>قائمة التطبيق</figcaption></figure>
+</div>
+
+<h2 id="pay">للشراء والتواصل</h2>
+<p>للشراء أو أي استفسار، اضغط الزرار أو ابحث عن اليوزر ده في واتساب:</p>
+<p><a class="user" dir="ltr" href="https://wa.me/Ra.Alpha" style="text-decoration:none">@Ra.Alpha</a></p>
+<p class="note">التطبيق مش من متجر تطبيقات وبيتثبّت يدوي: هتسمح لمتصفحك بتثبيت التطبيقات من مصادر غير معروفة. التطبيق نسخة تجريبية.</p>
+<footer>Shade 0.12 · نسخة تجريبية</footer>
+</div>
+</body>
+</html>
